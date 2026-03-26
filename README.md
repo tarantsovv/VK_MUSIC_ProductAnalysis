@@ -1,1 +1,1 @@
-# VK_MUSIC_ProductAnalysis
+Продуктовый аудит VK Музыки для VK Product Bootcamp
